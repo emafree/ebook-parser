@@ -1,0 +1,29 @@
+[package]
+name = "ebook-parser"
+version = "0.1.0"
+edition = "2021"
+
+[features]
+show = []
+
+[dependencies]
+clap = { version = "4.5.26", features = ["derive"] }
+epub = "2.1.2"
+regex = "1.5"
+cssparser = "0.35.0"
+scraper = "0.23.1"
+walkdir = "2.5.0"
+thiserror = "2.0.12"
+once_cell = "1.21.3"
+lightningcss = "1.0.0-alpha.65"
+log = "0.4.27"
+fern = "0.7.1"
+chrono = "0.4.40"
+ego-tree = "0.10.0"
+strsim = "0.11.1"
+rayon = "1.10.0"
+fnv = "1.0.7"
+zip = "3.0.0"
+dashmap = "6.1.0"
+human_name = "2.0.4"
+lazy_static = "1.5.0"
